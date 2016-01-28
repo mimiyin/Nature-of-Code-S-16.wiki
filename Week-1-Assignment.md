@@ -26,7 +26,7 @@
 ### Directions
    * Document your work on the web and link to it below.  
    * Add a <b>copy</b> of your work to our shared Google Drive folder.
-   * Post by <b>10AM on Monday morning, Feb 2nd</b>.  I will go through and select 3-5 assignments to review in class.
 
 ### Post your work
+   * Your Name + Link
    
