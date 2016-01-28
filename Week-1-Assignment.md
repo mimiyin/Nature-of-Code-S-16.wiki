@@ -26,6 +26,7 @@
 ### Directions
    * Document your work on the web and link to it below.  
    * Add a <b>copy</b> of your work to our shared Google Drive folder.
+   * Please post by 10AM Monday morning.
 
 ### Post your work
    * Your Name + Link
