@@ -40,3 +40,4 @@
 * Naoki Ishizuka [documentation & sketch](http://www.naokiishizuka.com/?p=237)
 
 * Matt Goral [documentation & sketch](http://www.mattgoral.tv/2016/02/03/nature-of-code-week-1/)
+* Phil Guo [documentation](http://philguo.com/blog/2016/manipulating-1m-particles/)
