@@ -41,3 +41,4 @@
 
 * Matt Goral [documentation & sketch](http://www.mattgoral.tv/2016/02/03/nature-of-code-week-1/)
 * Phil Guo [documentation](http://philguo.com/blog/2016/manipulating-1m-particles/)
+* Yue Hu [documentation](http://anyemelody.com/2016/02/03/nature-of-code-week-1/)
