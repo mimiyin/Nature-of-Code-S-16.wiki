@@ -36,3 +36,4 @@
    * Yiting Liu [documentation & sketch](http://www.yitingliu.com/noc/week1probabilitygaussian-distributionnoise/)   
    * Lindsey Johnson [sketch](http://www.itp.lindseyfrances.com/NOC/NOC-Week1-Assignment/)
    * Marcela Nowak [documentation](http://itp.marcelanowak.com/random-walker-perlin-noise/)
+   * Wipawe Sirikolkarn [documentation](http://www.neon-sense.com/2016/02/02/nature-of-code-noise/) sketches [1](http://neon-sense.com/noc/noise1/), [2](http://neon-sense.com/noc/noise2/), [3](http://neon-sense.com/noc/noise3/), [4](http://neon-sense.com/noc/noise4/)  
