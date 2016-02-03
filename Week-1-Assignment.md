@@ -35,5 +35,5 @@
    * Xiwei Huang [documentation & sketch](http://xiweihuang.com/spring-2016/noc/vector-assignment/)
    * Yiting Liu [documentation & sketch](http://www.yitingliu.com/noc/week1probabilitygaussian-distributionnoise/)   
    * Lindsey Johnson [sketch](http://www.itp.lindseyfrances.com/NOC/NOC-Week1-Assignment/)
-   * Marcela Nowak [documentation](http://itp.marcelanowak.com/random-walker-perlin-noise/) [sketch1](http://itp.marcelanowak.com/Nature%20of%20Code%202016/HOMEWORK_1/blue_lines/)[sketch2](http://itp.marcelanowak.com/Nature%20of%20Code%202016/HOMEWORK_1/colorful_walker)
+   * Marcela Nowak [documentation](http://itp.marcelanowak.com/random-walker-perlin-noise/) sketches [sketch1](http://itp.marcelanowak.com/Nature%20of%20Code%202016/HOMEWORK_1/blue_lines/)[sketch2] (http://itp.marcelanowak.com/Nature%20of%20Code%202016/HOMEWORK_1/colorful_walker) [sketch3 ]  (http://itp.marcelanowak.com/Nature%20of%20Code%202016/HOMEWORK_1/bee)
    * Wipawe Sirikolkarn [documentation](http://www.neon-sense.com/2016/02/02/nature-of-code-noise/) sketches [1](http://neon-sense.com/noc/noise1/), [2](http://neon-sense.com/noc/noise2/), [3](http://neon-sense.com/noc/noise3/), [4](http://neon-sense.com/noc/noise4/)  
