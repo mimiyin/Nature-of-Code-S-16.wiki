@@ -29,5 +29,5 @@
    * Please post by 10AM Wednesday mornings.
 
 ### Post your work
-   * Chelsea Pfohl [documentation & sketch](http://www.chelseapfohl.nyc/assignment_1/)
+   * Chelsea Pfohl [documentation & sketch](http://www.chelseapfohl.nyc/2016/02/02/assignment-1/)
    
