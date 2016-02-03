@@ -35,3 +35,4 @@
    * Xiwei Huang [documentation & sketch](http://xiweihuang.com/spring-2016/noc/vector-assignment/)
    * Yiting Liu [documentation & sketch](http://www.yitingliu.com/noc/week1probabilitygaussian-distributionnoise/)   
    * Lindsey Johnson [sketch](http://www.itp.lindseyfrances.com/NOC/NOC-Week1-Assignment/)
+   * Marcela Nowak [documentation](http://itp.marcelanowak.com/random-walker-perlin-noise/)
