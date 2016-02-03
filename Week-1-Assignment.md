@@ -31,6 +31,5 @@
 ### Post your work
    * Chelsea Pfohl [documentation & sketch](http://www.chelseapfohl.nyc/2016/02/02/assignment-1/)
    * Ondina Frate - [Perlin] (http://ondinafrate.com/NOF/OpticalIllusion_Perlin_Ondina_Frate/) & [Gaussian] (http://ondinafrate.com/NOF/Gaussian_Ondina_Frate/)
-
-＊ Fengyi Zhu - [documentation & sketch](http://www.fengyizhu.com/3d-rectangle-rendering-through-random-walk/)
+   * Fengyi Zhu - [documentation & sketch](http://www.fengyizhu.com/3d-rectangle-rendering-through-random-walk/)
    
