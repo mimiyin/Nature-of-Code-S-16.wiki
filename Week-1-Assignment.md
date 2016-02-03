@@ -33,4 +33,4 @@
    * Ondina Frate - [Perlin] (http://ondinafrate.com/NOF/OpticalIllusion_Perlin_Ondina_Frate/) & [Gaussian] (http://ondinafrate.com/NOF/Gaussian_Ondina_Frate/)
    * Fengyi Zhu - [documentation & sketch](http://www.fengyizhu.com/3d-rectangle-rendering-through-random-walk/)
    * Xiwei Huang [documentation & sketch](http://xiweihuang.com/spring-2016/noc/vector-assignment/)
-   
+   * Yiting Liu [documentation & sketch](http://www.yitingliu.com/noc/week1probabilitygaussian-distributionnoise/)   
