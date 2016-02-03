@@ -30,7 +30,7 @@
 
 ### Post your work
    * Chelsea Pfohl [documentation & sketch](http://www.chelseapfohl.nyc/2016/02/02/assignment-1/)
-   * Ondina Frate - [documentation] (http://ondinafrate.com/category/the-nature-of-code/) [Perlin] (http://ondinafrate.com/NOF/OpticalIllusion_Perlin_Ondina_Frate/) & [Gaussian] (http://ondinafrate.com/NOF/Gaussian_Ondina_Frate/)
+   * Ondina Frate - [documentation] (http://ondinafrate.com/category/the-nature-of-code/) [sketch1] (http://ondinafrate.com/NOF/OpticalIllusion_Perlin_Ondina_Frate/) & [sketch2] (http://ondinafrate.com/NOF/Gaussian_Ondina_Frate/)
    * Fengyi Zhu - [documentation & sketch](http://www.fengyizhu.com/3d-rectangle-rendering-through-random-walk/)
    * Xiwei Huang [documentation & sketch](http://xiweihuang.com/spring-2016/noc/vector-assignment/)
    * Yiting Liu [documentation & sketch](http://www.yitingliu.com/noc/week1probabilitygaussian-distributionnoise/)   
