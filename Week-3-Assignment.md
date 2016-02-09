@@ -1,7 +1,5 @@
 ## Preview
-   * Videos + Book Chapters, Examples for Week
-      * How would you go about taking the [AdditiveWave](https://github.com/shiffman/The-Nature-of-Code-Examples/blob/master/chp3_oscillation/AdditiveWave/AdditiveWave.pde) example from Chapter 3 and refashioning it as a Particle System?
-      * What are some good examples where inheritance would be useful?
+   * Videos + Book Chapters, Examples for Week 4
 
 ### Oscillate! Add it to a previous assignment or make a new one.  Some suggestions:
 
