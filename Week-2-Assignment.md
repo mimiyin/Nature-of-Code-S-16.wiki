@@ -26,3 +26,4 @@ Choose one or create your own.
    * [chelsea](http://chelseapfohl.nyc/assignment_2)[documentation](http://www.chelseapfohl.nyc/2016/02/09/nature-of-code-week-2/)
    * [Lindsey](http://www.itp.lindseyfrances.com/NOC/NOC-Week2-Assignment/)
    * Yiting Liu [documentation](http://www.yitingliu.com/noc/week2-forces/)
+   * Muqing Niu [documentation](http://sabrinaaa.com/2016/02/10/go-for-her_nature-of-code-2-0/)
