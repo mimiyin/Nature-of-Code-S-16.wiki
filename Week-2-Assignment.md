@@ -29,4 +29,4 @@ Choose one or create your own.
    * Muqing Niu [documentation](http://sabrinaaa.com/2016/02/10/go-for-her_nature-of-code-2-0/)
    * Fengyi Zhu [documentation](http://www.fengyizhu.com/gravitational-force-3d-rectangles-transformation/)
    * [Phil](http://philguo.com/blog/2016/newtonian-atom-simulation/)
-   *[Jesse H](http://11bsouth.com/Class2/)
+   * [Jesse H](http://11bsouth.com/Class2/)
