@@ -28,3 +28,4 @@ Choose one or create your own.
    * Yiting Liu [documentation](http://www.yitingliu.com/noc/week2-forces/)
    * Muqing Niu [documentation](http://sabrinaaa.com/2016/02/10/go-for-her_nature-of-code-2-0/)
    * Fengyi Zhu [documentation](http://www.fengyizhu.com/gravitational-force-3d-rectangles-transformation/)
+   * [Phil](http://philguo.com/blog/2016/newtonian-atom-simulation/)
