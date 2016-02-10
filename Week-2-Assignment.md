@@ -23,6 +23,7 @@ Choose one or create your own.
 
 ### Post your work
    * [Your Name](Link to your post)
+   * [Viniyata](http://itp.viniyatapany.com/spring-2016/nature-of-code/forces/)
    * chelsea [sketch1](http://chelseapfohl.nyc/assignment_2),[balloon attempt 1](http://www.chelseapfohl.nyc/balloon/), [balloon attempt 2](http://www.chelseapfohl.nyc/balloon2/), [documentation](http://www.chelseapfohl.nyc/2016/02/09/nature-of-code-week-2/)
    * [Lindsey](http://www.itp.lindseyfrances.com/NOC/NOC-Week2-Assignment/)
    * Yiting Liu [documentation](http://www.yitingliu.com/noc/week2-forces/)
