@@ -24,3 +24,4 @@ Choose one or create your own.
 ### Post your work
    * [Your Name](Link to your post)
    * [chelsea](http://chelseapfohl.nyc/assignment_2)[documentation](http://www.chelseapfohl.nyc/2016/02/09/nature-of-code-week-2/)
+   * [Lindsey](http://www.itp.lindseyfrances.com/NOC/NOC-Week2-Assignment/)
