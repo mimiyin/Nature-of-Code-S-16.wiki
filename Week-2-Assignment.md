@@ -31,7 +31,6 @@ Choose one or create your own.
    * [Phil](http://philguo.com/blog/2016/newtonian-atom-simulation/)
    * [Jesse H](http://11bsouth.com/Class2/)
    * [naoki](http://www.naokiishizuka.com/?p=245)
-   * [Ondina](http://ondinafrate.com/noc/Homework_NOC_Week2_Forces/) [documentation](http://ondinafrate.com/2016/02/10/forces/)
+   * [Ondina](http://ondinafrate.com/noc/Homework_NOC_Week2_Forces/[documentation(http://ondinafrate.com/2016/02/10/forces/)
    * Wipawe [sketch](http://neon-sense.com/noc/force/) [documentation](http://www.neon-sense.com/2016/02/10/nature-of-code-ii-force/)
-
    * Xiwei [sketch&Documentation](http://xiweihuang.com/spring-2016/noc/dancing-boids/)
