@@ -25,4 +25,5 @@
 Please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 10am on Wednesday morning.
 
 ### Post your work
+   * [Your Name](Link to your post)
    * Regina [documentation & sketches](http://www.blog.reginavetka.com/2016/02/16/oscillation/)
