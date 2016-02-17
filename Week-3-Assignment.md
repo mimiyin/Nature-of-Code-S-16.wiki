@@ -33,3 +33,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Franklin Fengyi Zhu [documentation] (http://itp.fengyizhu.com/dna/)   
    * Phil [documentation](http://philguo.com/blog/2016/lorenz-attractor/)
    * Yiting Liu [documentation] (http://www.yitingliu.com/noc/week3oscillation/)
+   * naoki [documentation & sketches](http://www.naokiishizuka.com/?p=258)
