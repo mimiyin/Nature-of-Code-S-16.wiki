@@ -28,3 +28,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * [Your Name](Link to your post)
    * Regina [documentation & sketches](http://www.blog.reginavetka.com/2016/02/16/oscillation/)
    * Chelsea [documentation & sketches](http://www.chelseapfohl.nyc/2016/02/17/nature-of-code-week-3/)
+   * Ondina [documentation] (http://ondinafrate.com/2016/02/16/maurer-rose-aka-oscillations/)
