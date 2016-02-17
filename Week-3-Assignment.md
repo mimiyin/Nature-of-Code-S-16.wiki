@@ -31,4 +31,5 @@ Please create a web page to document your homework. Make sure it include some vi
    * Ondina [documentation] (http://ondinafrate.com/2016/02/16/maurer-rose-aka-oscillations/) [sketch1] (http://ondinafrate.com/noc/Maurer_Rose_NOC_Homework3/) [sketch2] (http://ondinafrate.com/noc/n=6) [sketch3] (http://ondinafrate.com/noc/Maurer_Rose_N=3/)
    * Wipawe [documentation] (http://www.neon-sense.com/2016/02/16/nature-of-code-iii-oscillation/) [sketch] (http://neon-sense.com/noc/rose3/)
    * Franklin Fengyi Zhu [documentation] (http://itp.fengyizhu.com/dna/)   
+   * Phil [documentation](http://philguo.com/blog/2016/lorenz-attractor/)
    * Yiting Liu [documentation] (http://www.yitingliu.com/noc/week3oscillation/)
