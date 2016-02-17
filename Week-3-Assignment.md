@@ -39,3 +39,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Jesse [sketch](http://11bsouth.com/DearMelanie/)
    * Viniyata [Sketch](http://itp.viniyatapany.com/spring-2016/nature-of-code/oscillations/)
    * Xiwei [Doc&sketch](http://xiweihuang.com/itp/spring-2016/noc/pendulum-effect-exploring)
+   * Muqing [documentation] (http://sabrinaaa.com/2016/02/17/nature-of-code-week-3/)
