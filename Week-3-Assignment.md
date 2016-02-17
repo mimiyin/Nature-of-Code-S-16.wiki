@@ -36,4 +36,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * naoki [documentation & sketches](http://www.naokiishizuka.com/?p=258)
    * Melody [documentation] (http://anyemelody.com/2016/02/17/nature-of-code-week-3/)
    * Lindsey [sketch](http://www.itp.lindseyfrances.com/NOC/NOC-Week3-Assignment/NOC-Week3-Practice6/)
-  * Jesse [sketch](http://11bsouth.com/DearMelanie/)
+   * Jesse [sketch](http://11bsouth.com/DearMelanie/)
