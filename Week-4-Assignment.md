@@ -25,4 +25,5 @@ Please create a web page to document your homework. Make sure it include some vi
    * Wipawe - [sketch](http://neon-sense.com/noc/ParticleSystemWave/), [sketch](http://neon-sense.com/noc/ParticleSystemCircle/), [sketch](http://neon-sense.com/noc/ParticleSystemLoop/), [sketch](http://neon-sense.com/noc/ParticleSystemRose/), [documentation](http://www.neon-sense.com/2016/02/24/nature-of-code-iv-particle-system/)
    * Yiting Liu - [sketch](http://www.yitingliu.com/noc/week4particle-system-sound-visualization/)
    * Franklin - [Documentation](https://vimeo.com/156523276)
+   * Phil - [Documentation](http://philguo.com/blog/2016/populating-particle-system-from-meshes/)
    * naoki - [Documentation](http://www.naokiishizuka.com/?p=260)
