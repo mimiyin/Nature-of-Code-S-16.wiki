@@ -30,4 +30,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * naoki - [Documentation](http://www.naokiishizuka.com/?p=260)
    * Jia - [sketch](http://ohjia.github.io/nature-of-code/)
    * xiwei - [sketch](http://xiweihuang.com/itp/noc/shapesshapes)
-   * Jesse - [sketch](http://11bsouth.com/Particles)
+   * Jesse - [sketch](http://11bsouth.com/Particles)[Documentation](http://11bsouth.com/?p=269)
