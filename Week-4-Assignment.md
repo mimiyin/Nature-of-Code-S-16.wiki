@@ -20,7 +20,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * [Your Name](http://yourlinkhere.com)
    * Chelsea Pfohl - [sketch](http://www.chelseapfohl.nyc/skywriting/), [documentation](http://www.chelseapfohl.nyc/2016/02/23/nature-of-code-week-4/)
    * Ondina Frate - [sketch](http://ondinafrate.com/noc/Shattered%20Landscape/), [documentation](http://ondinafrate.com/2016/02/23/perlin-noise-shattered-into-pieces/)
-   * Regina - [sketch](http://www.blog.reginavetka.com/projects/Homework/)
+   * Regina - [sketch](http://www.blog.reginavetka.com/projects/Homework/),[documentation](http://www.blog.reginavetka.com/2016/02/24/particle-systems-repell/)
    * Melody - [sketch](http://anyemelody.com/2016/02/24/nature-of-code-week-4/)
    * Wipawe - [sketch](http://neon-sense.com/noc/ParticleSystemWave/), [sketch](http://neon-sense.com/noc/ParticleSystemCircle/), [sketch](http://neon-sense.com/noc/ParticleSystemLoop/), [sketch](http://neon-sense.com/noc/ParticleSystemRose/), [documentation](http://www.neon-sense.com/2016/02/24/nature-of-code-iv-particle-system/)
    * Yiting Liu - [sketch](http://www.yitingliu.com/noc/week4particle-system-sound-visualization/)
