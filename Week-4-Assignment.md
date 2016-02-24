@@ -22,3 +22,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Ondina Frate - [sketch](http://ondinafrate.com/noc/Shattered%20Landscape/), [documentation](http://ondinafrate.com/2016/02/23/perlin-noise-shattered-into-pieces/)
    * Regina - [sketch](http://www.blog.reginavetka.com/projects/Homework/)
    * Melody - [sketch](http://anyemelody.com/2016/02/24/nature-of-code-week-4/)
+   * Wipawe - [sketch](http://neon-sense.com/noc/ParticleSystemWave/), [sketch](http://neon-sense.com/noc/ParticleSystemCircle/), [sketch](http://neon-sense.com/noc/ParticleSystemLoop/), [sketch](http://neon-sense.com/noc/ParticleSystemRose/), [documentation](http://www.neon-sense.com/2016/02/24/nature-of-code-iv-particle-system/)
