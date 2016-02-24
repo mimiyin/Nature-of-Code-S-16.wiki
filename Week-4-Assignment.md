@@ -18,3 +18,4 @@ Please create a web page to document your homework. Make sure it include some vi
 
 ### Post your work
    * [Your Name](http://yourlinkhere.com)
+   * Chelsea Pfohl - [sketch](http://www.chelseapfohl.nyc/skywriting/), [documentation](http://www.chelseapfohl.nyc/2016/02/23/nature-of-code-week-4/)
