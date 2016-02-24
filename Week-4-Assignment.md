@@ -26,6 +26,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Yiting Liu - [sketch](http://www.yitingliu.com/noc/week4particle-system-sound-visualization/)
    * Franklin - [Documentation](https://vimeo.com/156523276)
    * Phil - [Documentation](http://philguo.com/blog/2016/populating-particle-system-from-meshes/)
+   * Viniyata - [Sketch](http://itp.viniyatapany.com/nature-of-code/inheritance-03/) [Documentation] (http://itp.viniyatapany.com/spring-2016/nature-of-code/inheritance/)
    * naoki - [Documentation](http://www.naokiishizuka.com/?p=260)
    * Jia - [sketch](http://ohjia.github.io/nature-of-code/)
    * xiwei - [sketch](http://xiweihuang.com/itp/noc/shapesshapes)
