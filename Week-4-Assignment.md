@@ -24,7 +24,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * Melody - [sketch](http://anyemelody.com/2016/02/24/nature-of-code-week-4/)
    * Wipawe - [sketch](http://neon-sense.com/noc/ParticleSystemWave/), [sketch](http://neon-sense.com/noc/ParticleSystemCircle/), [sketch](http://neon-sense.com/noc/ParticleSystemLoop/), [sketch](http://neon-sense.com/noc/ParticleSystemRose/), [documentation](http://www.neon-sense.com/2016/02/24/nature-of-code-iv-particle-system/)
    * Yiting Liu - [sketch](http://www.yitingliu.com/noc/week4particle-system-sound-visualization/)
-   * Franklin - [Documentation](https://vimeo.com/156523276)
+   * Franklin - [Documentation](http://itp.fengyizhu.com/furry-red/)
    * Phil - [Documentation](http://philguo.com/blog/2016/populating-particle-system-from-meshes/)
    * Viniyata - [Sketch](http://itp.viniyatapany.com/nature-of-code/inheritance-03/) [Documentation] (http://itp.viniyatapany.com/spring-2016/nature-of-code/inheritance/)
    * naoki - [Documentation](http://www.naokiishizuka.com/?p=260)
