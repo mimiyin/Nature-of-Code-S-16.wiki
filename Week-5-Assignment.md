@@ -13,4 +13,4 @@
 Please create a web page to document your homework. Make sure it include some visual documentation of your work as well as the source code.  To the extent possible, please post your link before 10am on Wed morning, Mar 2.   
 
 ### Post your work
-   * Franklin Zhu [Documentation](http://itp.fengyizhu.com/lineage/)
+   * Franklin Zhu - [Documentation](http://itp.fengyizhu.com/lineage/)
