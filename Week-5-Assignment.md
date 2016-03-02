@@ -17,3 +17,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Ondina Frate - [sketch] (http://ondinafrate.com/noc/Casey%20Reas_Process_Compendium/) [Documentation](http://ondinafrate.com/2016/03/01/casey-reass-process-compendium/)
    * Wipawe - [sketch] (http://neon-sense.com/noc/flowfield/) [Documentation](http://www.neon-sense.com/2016/03/01/nature-of-code-v-autonomous-agent/)
    * Yiting Liu - [sketch] (http://www.yitingliu.com/noc/week5sparkles/)
+   * naoki - [sketch] (http://www.naokiishizuka.com/projects/natureOfCode/agents_edit/)
