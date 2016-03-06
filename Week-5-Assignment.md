@@ -22,3 +22,4 @@ Please create a web page to document your homework. Make sure it include some vi
    * Jesse H - [sketch] (http://11bsouth.com/VehiclesNOC/) [Documentation] (http://11bsouth.com/?p=285)
    * xiwei - [Documentation] (http://xiweihuang.com/itp/nature-of-code/flowing)
    * Viniyata - [Sketch] (http://itp.viniyatapany.com/nature-of-code/flowfield_03/index.html) [Documentation] (http://itp.viniyatapany.com/spring-2016/nature-of-code/autonomous-agents/)
+   * Chelsea - [sketch](http://www.chelseapfohl.nyc/FlockingColor/), [documentation](http://www.chelseapfohl.nyc/2016/03/06/nature-of-code-week-5/)
