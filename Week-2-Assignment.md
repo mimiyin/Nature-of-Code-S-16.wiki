@@ -40,5 +40,4 @@ Choose one or create your own.
    * Matt
    * Marcela
    * Jiashan
-   * Chelsea
    * Catherine
