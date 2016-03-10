@@ -25,3 +25,9 @@ Please create a web page to document your homework. Make sure it include some vi
    * Viniyata - [Sketch] (http://itp.viniyatapany.com/nature-of-code/flowfield_03/index.html) [Documentation] (http://itp.viniyatapany.com/spring-2016/nature-of-code/autonomous-agents/)
    * Chelsea - [sketch](http://www.chelseapfohl.nyc/FlockingColor/), [documentation](http://www.chelseapfohl.nyc/2016/03/06/nature-of-code-week-5/)
    * Muqing - [documentation](http://sabrinaaa.com/2016/03/09/nature-of-code-week5_ball-in-the-room/)
+   * Catherine
+   * Matt
+   * Jiashan
+   * Melody
+   * Lindsey
+   * Regina
