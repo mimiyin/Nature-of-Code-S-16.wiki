@@ -42,7 +42,6 @@
    * Phil Guo [documentation](http://philguo.com/blog/2016/manipulating-1m-particles/)
    * Yue Hu [documentation](http://anyemelody.com/2016/02/03/nature-of-code-week-1/)
    * Catherine
-   * Chelsea
    * Jesse
    * Jiashan
    * Muqing
