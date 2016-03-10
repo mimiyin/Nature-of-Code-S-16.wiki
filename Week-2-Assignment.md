@@ -36,3 +36,9 @@ Choose one or create your own.
    * Wipawe [sketch](http://neon-sense.com/noc/force/) [documentation](http://www.neon-sense.com/2016/02/10/nature-of-code-ii-force/)
    * Xiwei [sketch&Documentation](http://xiweihuang.com/spring-2016/noc/dancing-boids/)
    * Yue Hu[Document](http://anyemelody.com/2016/02/10/nature-of-code-week2/)
+   * Regina
+   * Matt
+   * Marcela
+   * Jiashan
+   * Chelsea
+   * Catherine
