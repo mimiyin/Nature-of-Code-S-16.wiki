@@ -32,3 +32,7 @@ Please create a web page to document your homework. Make sure it include some vi
    * xiwei - [sketch](http://xiweihuang.com/itp/noc/shapesshapes)
    * Jesse - [sketch](http://11bsouth.com/Particles) [Documentation](http://11bsouth.com/?p=269)
    * Muqing - [Documentation](http://sabrinaaa.com/2016/02/26/nature-of-code-week-4_-look-at-me/)
+   * Catherine
+   * Matt
+   * Lindsey
+   * Marcela
