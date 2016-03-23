@@ -30,7 +30,7 @@ Post a link to your project documentation below:
    * Chelsea
    * Marcela [sketch] (http://itp.marcelanowak.com/Nature%20of%20Code%202016/midterm_NOC) [documentation] (http://itp.marcelanowak.com/nature-of-code-midterm/)
    * Franklin
-   * Jesse [sketch] (http://11bsouth.com/DeadFlowers/)
+   * Jesse [sketch] (http://11bsouth.com/DeadFlowers/) [Doc] (http://11bsouth.com/?p=312)
    * Phil
    * Jia
    * Lindsey
