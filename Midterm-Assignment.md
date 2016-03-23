@@ -37,7 +37,7 @@ Post a link to your project documentation below:
    * Matt
    * Muqing
    * Naoki
-   * Ondina
+   * Ondina [sketch](http://ondinafrate.com/noc/Midterm_NOC/)[documentation](http://ondinafrate.com/2016/03/22/wind-flow-field/)
    * Regina
    * Viniyata
    * Wipawe
