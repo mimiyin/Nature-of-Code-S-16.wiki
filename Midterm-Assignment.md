@@ -41,6 +41,6 @@ Post a link to your project documentation below:
    * Regina
    * Viniyata
    * Wipawe
-   * Xiwei
+   * Xiwei [documentation](http://xiweihuang.com/itp/nature-of-code/experiments-with-3d-node-gridmatspringflocking)
    * Yiting [sketch](http://www.yitingliu.com/NOC/midterm/War%20of%20Shapes/index.html) [documentation](http://www.yitingliu.com/noc/war-of-shapes/)
    * Melody [sketch](http://melodyhu.com/code/DancingSpring/)
