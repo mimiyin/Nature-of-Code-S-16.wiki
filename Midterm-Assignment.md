@@ -29,11 +29,11 @@ Post a link to your project documentation below:
    * Catherine
    * Chelsea
    * Franklin
+   * Marcela [sketch] (http://itp.marcelanowak.com/Nature%20of%20Code%202016/midterm_NOC)
    * Jesse
    * Phil
    * Jia
    * Lindsey
-   * Marcela
    * Matt
    * Muqing
    * Naoki
