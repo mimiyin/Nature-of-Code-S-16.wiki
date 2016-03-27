@@ -39,7 +39,7 @@ Post a link to your project documentation below:
    * Naoki
    * Ondina [sketch](http://ondinafrate.com/noc/Midterm_NOC/) [documentation](http://ondinafrate.com/2016/03/22/wind-flow-field/)
    * Regina
-   * Viniyata [sketch](http://itp.viniyatapany.com/nature-of-code/midTerm-05/)
+   * Viniyata [sketch](http://itp.viniyatapany.com/nature-of-code/midTerm-05/) [documentation] (http://itp.viniyatapany.com/spring-2016/nature-of-code/the-frankenstein-midterm/)
    * Wipawe [sketch](http://neon-sense.com/noc/Midterm/) [documentation](http://www.neon-sense.com/2016/03/22/nature-of-code-midterm/)
    * Xiwei [documentation](http://xiweihuang.com/itp/nature-of-code/experiments-with-3d-node-gridmatspringflocking)
    * Yiting [sketch](http://www.yitingliu.com/NOC/midterm/War%20of%20Shapes/index.html) [documentation](http://www.yitingliu.com/noc/war-of-shapes/)
