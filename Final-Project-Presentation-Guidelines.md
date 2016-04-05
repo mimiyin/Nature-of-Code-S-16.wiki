@@ -1,8 +1,8 @@
 # Final Project Presentation Guidelines
 
-Your final project is a four week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be on Monday, April 6th and Monday, April 13th. 
+Your final project is a 2-week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be on Wed, April 13. 
 
-The final project should be a creative project that *builds off* of or *is inspired by* the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming
+The final project should be a creative project that *builds off* of or *is inspired by* the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming.
 
 Link below to your final project presentation.
 
@@ -20,3 +20,21 @@ Link below to your final project presentation.
 * Future directions?
 
 ### Post your links!
+   * Franklin Zhu
+   * Ondina Frate
+   * Wipawe
+   * Yiting Liu
+   * naoki
+   * Marcela
+   * Phil
+   * Jesse H
+   * xiwei
+   * Viniyata
+   * Chelsea
+   * Muqing
+   * Catherine
+   * Matt
+   * Jiashan
+   * Melody
+   * Lindsey
+   * Regina
