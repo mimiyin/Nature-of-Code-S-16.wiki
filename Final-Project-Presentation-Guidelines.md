@@ -4,6 +4,13 @@ Your final project is a 2-week assignment to be completed in two stages (proposa
 
 The final project should be a creative project that *builds off* of or *is inspired by* the concepts we've covered this semester. You should feel free to think non-traditionally, final projects do not need to be screen-based or even involve programming.
 
+### Guidelines for the Proposal
+- Concepts from the syllabus you want to work with?
+- Code you'd like to start with?
+- Sources of inspiration?
+- Content + Assets? Drawings, Images, Video, Sound, Text, Data Sources?
+- Questions for the class?
+
 Link below to your final project presentation.
 
 * Title
