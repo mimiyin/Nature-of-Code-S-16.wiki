@@ -43,5 +43,5 @@ Link below to your final project presentation.
    * Matt
    * Jiashan
    * Melody
-   * Lindsey
+   * [Lindsey](http://www.itp.lindseyfrances.com/2016/04/12/noc-final-proposals/)
    * Regina
