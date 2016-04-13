@@ -33,7 +33,7 @@ Link below to your final project presentation.
    * Yiting Liu [Final Project Proposal] (http://www.yitingliu.com/noc/final-project-proposal-war-of-shapes/)
    * naoki
    * Marcela
-   * Phil
+   * Phil [Final Project Proposal](http://philguo.com/blog/2016/noc-final-proposal/)
    * Jesse H
    * xiwei
    * Viniyata
