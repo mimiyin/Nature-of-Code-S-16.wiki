@@ -28,7 +28,7 @@ Link below to your final project presentation.
 
 ### Post your links!
    * Franklin Zhu
-   * Ondina Frate
+   * Ondina Frate [Final Project Proposal] (http://ondinafrate.com/2016/04/12/toxiclibs/)
    * Wipawe
    * Yiting Liu
    * naoki
