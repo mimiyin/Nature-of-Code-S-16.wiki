@@ -32,7 +32,7 @@ Link below to your final project presentation.
    * [Wipawe] (http://www.neon-sense.com/2016/04/13/nature-of-code-final-proposal/)
    * Yiting Liu [Final Project Proposal] (http://www.yitingliu.com/noc/final-project-proposal-war-of-shapes/)
    * naoki
-   * Marcela
+   * Marcela [Coral Reef] (http://itp.marcelanowak.com/nature-of-code-final-proposal/)
    * Phil [Final Project Proposal](http://philguo.com/blog/2016/noc-final-proposal/)
    * Jesse H
    * xiwei
