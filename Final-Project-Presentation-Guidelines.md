@@ -34,7 +34,7 @@ Link below to your final project presentation.
    * naoki
    * Marcela [Coral Reef] (http://itp.marcelanowak.com/nature-of-code-final-proposal/)
    * Phil [Final Project Proposal](http://philguo.com/blog/2016/noc-final-proposal/)
-   * Jesse H
+   * Jesse H [Proposal] (http://11bsouth.com/?p=329)
    * xiwei
    * Viniyata
    * Chelsea
