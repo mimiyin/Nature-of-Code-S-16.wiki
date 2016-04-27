@@ -37,7 +37,7 @@ Link below to your final project presentation.
    * Jesse H [Proposal] (http://11bsouth.com/?p=329)
    * xiwei
    * Viniyata
-   * Chelsea
+   * [Chelsea] (http://www.chelseapfohl.nyc/flowgame/)
    * Muqing
    * Catherine
    * Matt
