@@ -28,7 +28,7 @@ Link below to your final project presentation.
 
 ### Post your links!
    * Franklin Zhu [Final] (http://fengyizhu.com/KUI)
-   * Ondina Frate [Final Project Proposal] (http://ondinafrate.com/2016/04/12/toxiclibs/)
+   * Ondina Frate [Final Project Proposal] (http://ondinafrate.com/2016/04/12/toxiclibs/) [Final Project] (http://ondinafrate.com/2016/04/19/noc-final-project/)
    * [Wipawe] (http://www.neon-sense.com/2016/04/13/nature-of-code-final-proposal/)
    * Yiting Liu [Final Project Proposal] (http://www.yitingliu.com/noc/final-project-proposal-war-of-shapes/)
    * naoki
