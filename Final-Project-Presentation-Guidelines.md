@@ -41,7 +41,7 @@ Link below to your final project presentation.
    * Muqing
    * Catherine
    * Matt
-   * Jiashan
+   * Jia [Magic Ants](ask-magic-ants.herokuapp.com) Works in Chrome. Click anywhere outside the canvas to enable mic.
    * Melody
    * [Lindsey](http://www.itp.lindseyfrances.com/2016/04/12/noc-final-proposals/)
    * Regina [FINAL](http://www.blog.reginavetka.com/2016/04/27/noc-final/) 
