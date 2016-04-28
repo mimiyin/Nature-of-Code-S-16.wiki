@@ -44,4 +44,4 @@ Link below to your final project presentation.
    * Jiashan
    * Melody
    * [Lindsey](http://www.itp.lindseyfrances.com/2016/04/12/noc-final-proposals/)
-   * Regina [FINAL](http://www.blog.reginavetka.com/wp-admin/post.php?post=742&action=edit) 
+   * Regina [FINAL](http://www.blog.reginavetka.com/2016/04/27/noc-final/) 
