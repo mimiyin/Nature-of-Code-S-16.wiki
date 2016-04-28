@@ -35,7 +35,7 @@ Link below to your final project presentation.
    * Marcela [Coral Reef] (http://itp.marcelanowak.com/nature-of-code-final-proposal/)
    * Phil [Final Project Proposal](http://philguo.com/blog/2016/noc-final-proposal/)
    * Jesse H [Proposal] (http://11bsouth.com/?p=329)
-   * xiwei
+   * xiwei [Final](http://xiweihuang.com/itp/nature-of-code/flowers)
    * Viniyata
    * [Chelsea] (http://www.chelseapfohl.nyc/flowgame/)
    * Muqing
