@@ -33,7 +33,7 @@ Link below to your final project presentation.
    * Yiting Liu [Final Project Proposal] (http://www.yitingliu.com/noc/final-project-proposal-war-of-shapes/) [Documentation](http://www.yitingliu.com/noc/the-chaser/)
    * naoki
    * Marcela [Coral Reef] (http://itp.marcelanowak.com/nature-of-code-final-proposal/)
-   * Phil [One Moment, One World](http://philguo.com/one-moment-one-world/)
+   * Phil [One Moment, One World](http://philguo.com/blog/2016/one-moment-one-world/)
    * Jesse H [Proposal] (http://11bsouth.com/?p=329)
    * xiwei [Final](http://xiweihuang.com/itp/nature-of-code/flowers)
    * Viniyata
