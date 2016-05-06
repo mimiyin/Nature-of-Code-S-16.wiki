@@ -42,6 +42,6 @@ Link below to your final project presentation.
    * Catherine
    * Matt
    * Jia [Magic Ants](http://ask-magic-ants.herokuapp.com/) Works in Chrome. Click anywhere outside the canvas to enable mic.
-   * Melody
+   * Melody [Sound Emotion] (http://melodyhu.com/project/voice-visualization/)
    * [Lindsey](http://www.itp.lindseyfrances.com/2016/04/12/noc-final-proposals/)
    * Regina [FINAL](http://www.blog.reginavetka.com/2016/04/27/noc-final/) 
