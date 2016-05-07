@@ -31,7 +31,7 @@ Link below to your final project presentation.
    * Ondina Frate [Final Project Proposal] (http://ondinafrate.com/2016/04/12/toxiclibs/) [Final Project] (http://ondinafrate.com/2016/04/19/noc-final-project/)
    * [Wipawe] (http://www.neon-sense.com/2016/04/27/nature-of-code-final/)
    * Yiting Liu [Final Project Proposal] (http://www.yitingliu.com/noc/final-project-proposal-war-of-shapes/) [Documentation](http://www.yitingliu.com/noc/the-chaser/)
-   * naoki[final] (http://www.naokiishizuka.com/?p=308)
+   * naoki [final] (http://www.naokiishizuka.com/?p=308)
    * Marcela [Coral Reef] (http://itp.marcelanowak.com/nature-of-code-final-proposal/)
    * Phil [One Moment, One World](http://philguo.com/blog/2016/one-moment-one-world/)
    * Jesse H [Proposal] (http://11bsouth.com/?p=329)
