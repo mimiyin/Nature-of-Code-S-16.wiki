@@ -38,7 +38,7 @@ Link below to your final project presentation.
    * xiwei [Final](http://xiweihuang.com/itp/nature-of-code/flowers)
    * Viniyata [Final Documentation](http://viniyatapany.com/of-aedes-and-anopheles.html) [Sound Test](http://itp.viniyatapany.com/nature-of-code/final/)
    * [Chelsea] (http://www.chelseapfohl.nyc/flowgame/)
-   * Muqing [final] (http://www.muqing.me/2016/05/17/rock-in-wild/)
+   * Muqing [Rock in wild] (http://www.muqing.me/2016/05/17/rock-in-wild/)
    * Catherine
    * Matt
    * Jia [Magic Ants](http://ask-magic-ants.herokuapp.com/) Works in Chrome. Click anywhere outside the canvas to enable mic.
